@@ -1,0 +1,428 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 AppleSymbols;\f2\fnil\fcharset0 AppleColorEmoji;
+}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red109\green115\blue120;\red212\green212\blue212;
+\red113\green192\blue131;}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c50196\c52549\c54510;\cssrgb\c86275\c86275\c86275;
+\cssrgb\c50588\c78824\c58431;}
+\margl1440\margr1440\vieww25100\viewh12940\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "en"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 Robocorp UX Submission | Search.Web3\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 <!-- Fonts: Inter for UI, Orbitron for Futuristic Headers -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         tailwind\cf9 \strokec9 .\cf5 \strokec5 config \cf9 \strokec9 =\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             theme\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 extend\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                     fontFamily\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                         sans\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf10 \strokec10 'Inter'\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 'sans-serif'\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                         display\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf10 \strokec10 'Orbitron'\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 'sans-serif'\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3                     colors\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf10 \strokec10 'warm-bg'\cf9 \strokec9 :\cf5 \strokec5  \cf10 \strokec10 '#f5f5f0'\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                         \cf10 \strokec10 'warm-text'\cf9 \strokec9 :\cf5 \strokec5  \cf10 \strokec10 '#2d2a26'\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                         'accent-soft': '#e0ded8',\cb1 \
+\cb3                         'robo-black': '#0a0a0a',\cb1 \
+\cb3                         'robo-neon': '#00ff9d',\cb1 \
+\cb3                         'robo-purple': '#7000ff',\cb1 \
+\cb3                     \}\cb1 \
+\cb3                 \}\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\cb3     </script>\cb1 \
+\cb3     <style>\cb1 \
+\cb3         /* Custom scrollbar for cleanliness */\cb1 \
+\cb3         ::-webkit-scrollbar \{\cb1 \
+\cb3             width: 8px;\cb1 \
+\cb3         \}\cb1 \
+\cb3         ::-webkit-scrollbar-track \{\cb1 \
+\cb3             background: #f1f1f1; \cb1 \
+\cb3         \}\cb1 \
+\cb3         ::-webkit-scrollbar-thumb \{\cb1 \
+\cb3             background: #ccc; \cb1 \
+\cb3             border-radius: 4px;\cb1 \
+\cb3         \}\cb1 \
+\cb3         ::-webkit-scrollbar-thumb:hover \{\cb1 \
+\cb3             background: #aaa; \cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         /* Animations */\cb1 \
+\cb3         @keyframes fadeIn \{\cb1 \
+\cb3             from \{ opacity: 0; transform: translateY(10px); \}\cb1 \
+\cb3             to \{ opacity: 1; transform: translateY(0); \}\cb1 \
+\cb3         \}\cb1 \
+\cb3         .animate-fade-in \{\cb1 \
+\cb3             animation: fadeIn 0.5s ease-out forwards;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         @keyframes pulse-glow \{\cb1 \
+\cb3             0%, 100% \{ box-shadow: 0 0 10px rgba(0, 255, 157, 0.2); \}\cb1 \
+\cb3             50% \{ box-shadow: 0 0 20px rgba(0, 255, 157, 0.6); \}\cb1 \
+\cb3         \}\cb1 \
+\cb3         .neon-pulse \{\cb1 \
+\cb3             animation: pulse-glow 3s infinite;\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         /* Chart Container Strict Styling */\cb1 \
+\cb3         .chart-container \{\cb1 \
+\cb3             position: relative;\cb1 \
+\cb3             width: 100%;\cb1 \
+\cb3             max-width: 600px;\cb1 \
+\cb3             margin-left: auto;\cb1 \
+\cb3             margin-right: auto;\cb1 \
+\cb3             height: 300px;\cb1 \
+\cb3             max-height: 400px;\cb1 \
+\cb3         \}\cb1 \
+\cb3         @media (min-width: 768px) \{\cb1 \
+\cb3             .chart-container \{\cb1 \
+\cb3                 height: 350px;\cb1 \
+\cb3             \}\cb1 \
+\cb3         \}\cb1 \
+\
+\cb3         /* Pipeline Connector Line Logic */\cb1 \
+\cb3         .connector-line \{\cb1 \
+\cb3             position: absolute;\cb1 \
+\cb3             background-color: #cbd5e1;\cb1 \
+\cb3             z-index: 0;\cb1 \
+\cb3             transition: all 0.5s ease;\cb1 \
+\cb3         \}\cb1 \
+\cb3         .connector-line.active \{\cb1 \
+\cb3             background-color: #00ff9d; /* Neon when active */\cb1 \
+\cb3         \}\cb1 \
+\cb3     </style>\cb1 \
+\
+\cb3     <!-- Chosen Palette: Warm Neutrals for the Portfolio Shell, Dark Neon for the Robocorp Brand -->\cb1 \
+\cb3     <!-- Application Structure Plan: \cb1 \
+\cb3          1. Context Dashboard: Visualizes the brief's market data (TAM/Audience) to show comprehension.\cb1 \
+\cb3          2. Task 1 (Landing Page): A contained, high-fidelity interactive iframe-like component.\cb1 \
+\cb3          3. Task 2 (SaaS Flow): A split-view simulation of the Prompt-to-Pipeline interaction.\cb1 \
+\cb3          4. Rationale: Embedded text modules explaining the UX decisions.\cb1 \
+\cb3          The structure separates the "Candidate's Analysis" from the "Design Solutions" while keeping everything accessible.\cb1 \
+\cb3     -->\cb1 \
+\cb3     <!-- Visualization & Content Choices:\cb1 \
+\cb3          - Market Overview: Doughnut Chart (TAM) and Radar Chart (Audience) to visualize the scale and diversity of the target market.\cb1 \
+\cb3          - Landing Page: HTML/CSS mockup to demonstrate "Futuristic/Minimalist" aesthetic directly.\cb1 \
+\cb3          - Pipeline Flow: HTML-based node graph (Divs + CSS lines) to demonstrate the "Magic Canvas" interaction without external diagram libraries.\cb1 \
+\cb3          - Interaction: Javascript simulation of AI generation delay to show "Trust Building" mechanisms (spinners, step-by-step reveal).\cb1 \
+\cb3     -->\cb1 \
+\cb3     <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->\cb1 \
+\cb3 </head>\cb1 \
+\cb3 <body class="bg-warm-bg text-warm-text font-sans antialiased min-h-screen flex flex-col">\cb1 \
+\
+\cb3     <!-- Navigation -->\cb1 \
+\cb3     <nav class="bg-white border-b border-accent-soft sticky top-0 z-50 shadow-sm">\cb1 \
+\cb3         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\cb1 \
+\cb3             <div class="flex justify-between h-16">\cb1 \
+\cb3                 <div class="flex items-center">\cb1 \
+\cb3                     <div class="flex-shrink-0 flex items-center gap-2">\cb1 \
+\cb3                         <span class="h-8 w-8 bg-black rounded-full flex items-center justify-center text-white font-display font-bold">R</span>\cb1 \
+\cb3                         <span class="font-bold text-xl tracking-tight">Robocorp<span class="text-gray-400 font-normal">.submission</span></span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3                 <div class="hidden sm:flex sm:space-x-8 h-full" id="nav-container">\cb1 \
+\cb3                     <!-- Nav items injected by JS -->\cb1 \
+\cb3                 </div>\cb1 \
+\cb3                 <!-- Mobile Menu Button -->\cb1 \
+\cb3                 <div class="flex items-center sm:hidden">\cb1 \
+\cb3                     <button id="mobile-menu-btn" class="text-gray-500 hover:text-gray-900 focus:outline-none p-2">\cb1 \
+\cb3                         <span class="text-2xl">
+\f1 \uc0\u9776 
+\f0 </span>\cb1 \
+\cb3                     </button>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\cb3         </div>\cb1 \
+\cb3         <!-- Mobile Nav -->\cb1 \
+\cb3         <div id="mobile-menu" class="hidden sm:hidden bg-white border-t border-gray-100">\cb1 \
+\cb3             <div class="px-2 pt-2 pb-3 space-y-1" id="mobile-nav-container"></div>\cb1 \
+\cb3         </div>\cb1 \
+\cb3     </nav>\cb1 \
+\
+\cb3     <!-- Main Content Area -->\cb1 \
+\cb3     <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">\cb1 \
+\cb3         \cb1 \
+\cb3         <!-- View: Context & Analysis -->\cb1 \
+\cb3         <section id="view-context" class="space-y-8 animate-fade-in">\cb1 \
+\cb3             <div class="bg-white rounded-xl p-8 shadow-sm border border-accent-soft">\cb1 \
+\cb3                 <h1 class="text-3xl font-bold mb-4 text-gray-900">Task Analysis & Market Context</h1>\cb1 \
+\cb3                 <p class="text-lg text-gray-600 max-w-3xl leading-relaxed mb-6">\cb1 \
+\cb3                     This submission addresses the UX challenges for <strong>Robocorp.co</strong>. \cb1 \
+\cb3                     Before diving into the high-fidelity solutions, we analyze the source brief to understand the magnitude of the opportunity ($1T+ TAM) and the diverse user base ranging from crypto-natives to enterprise businesses.\cb1 \
+\cb3                 </p>\cb1 \
+\cb3                 \cb1 \
+\cb3                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">\cb1 \
+\cb3                     <!-- TAM Chart -->\cb1 \
+\cb3                     <div class="bg-warm-bg rounded-lg p-6 flex flex-col items-center justify-center">\cb1 \
+\cb3                         <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-4">Total Addressable Market (TAM)</h3>\cb1 \
+\cb3                         <div class="chart-container">\cb1 \
+\cb3                             <canvas id="tamChart"></canvas>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <p class="text-xs text-center text-gray-400 mt-4">Estimated $1 Trillion Market Opportunity</p>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     <!-- Audience Radar -->\cb1 \
+\cb3                     <div class="bg-warm-bg rounded-lg p-6 flex flex-col items-center justify-center">\cb1 \
+\cb3                         <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-4">Target Adoption Segments</h3>\cb1 \
+\cb3                         <div class="chart-container">\cb1 \
+\cb3                             <canvas id="audienceChart"></canvas>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <p class="text-xs text-center text-gray-400 mt-4">From GenAI Devs (Early) to Global Businesses</p>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\
+\cb3             <!-- Strategy Briefs -->\cb1 \
+\cb3             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">\cb1 \
+\cb3                 <div class="bg-white p-6 rounded-lg border border-accent-soft hover:shadow-md transition-shadow cursor-pointer" onclick="app.navigate('task1')">\cb1 \
+\cb3                     <div class="flex items-center justify-between mb-4">\cb1 \
+\cb3                         <h2 class="text-xl font-bold">Task 1: Search.Web3</h2>\cb1 \
+\cb3                         <span class="px-2 py-1 bg-gray-100 text-xs rounded-full">Landing Page</span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <p class="text-gray-600 mb-4">\cb1 \
+\cb3                         <strong>Goal:</strong> Establish trust and future-vision for a decentralized search engine.\cb1 \
+\cb3                     </p>\cb1 \
+\cb3                     <p class="text-gray-600 text-sm">\cb1 \
+\cb3                         <strong>Approach:</strong> Minimalist, dark-mode aesthetic with neon accents. Focus on the duality of "Search" and "Exchange".\cb1 \
+\cb3                     </p>\cb1 \
+\cb3                     <div class="mt-4 text-indigo-600 font-medium text-sm flex items-center">View Prototype \uc0\u8594 </div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <div class="bg-white p-6 rounded-lg border border-accent-soft hover:shadow-md transition-shadow cursor-pointer" onclick="app.navigate('task2')">\cb1 \
+\cb3                     <div class="flex items-center justify-between mb-4">\cb1 \
+\cb3                         <h2 class="text-xl font-bold">Task 2: Magic Canvas</h2>\cb1 \
+\cb3                         <span class="px-2 py-1 bg-gray-100 text-xs rounded-full">SaaS Interface</span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <p class="text-gray-600 mb-4">\cb1 \
+\cb3                         <strong>Goal:</strong> Simplify complex pipeline generation via natural language.\cb1 \
+\cb3                     </p>\cb1 \
+\cb3                     <p class="text-gray-600 text-sm">\cb1 \
+\cb3                         <strong>Approach:</strong> A conversational "Dialogue" phase leading to a visual "Result" phase, building trust through transparency.\cb1 \
+\cb3                     </p>\cb1 \
+\cb3                     <div class="mt-4 text-indigo-600 font-medium text-sm flex items-center">View Prototype \uc0\u8594 </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\cb3         </section>\cb1 \
+\
+\
+\cb3         <!-- View: Task 1 (Landing Page) -->\cb1 \
+\cb3         <section id="view-task1" class="hidden animate-fade-in space-y-6">\cb1 \
+\cb3             <div class="flex justify-between items-end mb-2">\cb1 \
+\cb3                 <div>\cb1 \
+\cb3                     <h2 class="text-2xl font-bold text-gray-900">Task 1: Landing Page Design</h2>\cb1 \
+\cb3                     <p class="text-gray-500 text-sm">Theme: Futuristic, Minimalist, Decentralized.</p>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3                 <div class="text-right">\cb1 \
+\cb3                     <span class="text-xs text-gray-400 block mb-1">INTERACTIVE PROTOTYPE</span>\cb1 \
+\cb3                     <div class="flex gap-2">\cb1 \
+\cb3                         <button class="bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded text-xs transition" onclick="app.landingPage.toggleMode()">Toggle Brand Mode</button>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\
+\cb3             <!-- The Prototype Container -->\cb1 \
+\cb3             <div class="border-4 border-gray-800 rounded-xl overflow-hidden shadow-2xl relative h-[700px] w-full bg-robo-black text-white font-sans transition-colors duration-500" id="landing-container">\cb1 \
+\cb3                 \cb1 \
+\cb3                 <!-- Mock Browser Bar -->\cb1 \
+\cb3                 <div class="bg-gray-900 px-4 py-2 flex items-center gap-2 border-b border-gray-800">\cb1 \
+\cb3                     <div class="flex gap-1.5">\cb1 \
+\cb3                         <div class="w-3 h-3 rounded-full bg-red-500"></div>\cb1 \
+\cb3                         <div class="w-3 h-3 rounded-full bg-yellow-500"></div>\cb1 \
+\cb3                         <div class="w-3 h-3 rounded-full bg-green-500"></div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <div class="flex-1 bg-gray-800 rounded-md mx-4 px-3 py-1 text-xs text-gray-400 font-mono text-center">\cb1 \
+\cb3                         https://search.web3\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <!-- Content -->\cb1 \
+\cb3                 <div class="relative h-full flex flex-col items-center justify-center p-6 overflow-hidden">\cb1 \
+\cb3                     \cb1 \
+\cb3                     <!-- Background Effects -->\cb1 \
+\cb3                     <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">\cb1 \
+\cb3                         <div class="absolute top-[-20%] left-[-10%] w-[500px] h-[500px] bg-robo-purple rounded-full blur-[120px]"></div>\cb1 \
+\cb3                         <div class="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-robo-neon rounded-full blur-[120px]"></div>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     <!-- Nav inside prototype -->\cb1 \
+\cb3                     <div class="absolute top-6 left-0 right-0 px-8 flex justify-between items-center z-10">\cb1 \
+\cb3                         <div class="font-display font-bold text-2xl tracking-widest text-white">ROBOCORP<span class="text-robo-neon">.CO</span></div>\cb1 \
+\cb3                         <div class="hidden md:flex space-x-6 text-sm font-light text-gray-300">\cb1 \
+\cb3                             <a href="#" class="hover:text-robo-neon transition">Manifesto</a>\cb1 \
+\cb3                             <a href="#" class="hover:text-robo-neon transition">Tokenomics</a>\cb1 \
+\cb3                             <a href="#" class="hover:text-robo-neon transition">Developers</a>\cb1 \
+\cb3                             <a href="#" class="border border-white/20 px-4 py-1 rounded-full hover:bg-white hover:text-black transition">Connect Wallet</a>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     <!-- Main Hero -->\cb1 \
+\cb3                     <div class="relative z-10 w-full max-w-3xl text-center space-y-8">\cb1 \
+\cb3                         <div class="inline-block border border-robo-neon/30 bg-robo-neon/10 px-3 py-1 rounded-full text-robo-neon text-xs font-mono mb-4 animate-pulse">\cb1 \
+\cb3                             v.2.0 BETA LIVE\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         \cb1 \
+\cb3                         <h1 class="font-display text-5xl md:text-7xl font-bold tracking-tight leading-tight">\cb1 \
+\cb3                             SEARCH <span class="text-transparent bg-clip-text bg-gradient-to-r from-robo-neon to-robo-purple">DECENTRALIZED</span>\cb1 \
+\cb3                         </h1>\cb1 \
+\cb3                         \cb1 \
+\cb3                         <p class="text-gray-400 text-lg md:text-xl font-light max-w-2xl mx-auto">\cb1 \
+\cb3                             The first exchange engine for the generative web. Find knowledge, trade assets, and build pipelines in one query.\cb1 \
+\cb3                         </p>\cb1 \
+\
+\cb3                         <!-- Interactive Search Module -->\cb1 \
+\cb3                         <div class="mt-12 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-2 md:p-4 shadow-2xl hover:border-robo-neon/50 transition-colors duration-300 group">\cb1 \
+\cb3                             <!-- Tabs -->\cb1 \
+\cb3                             <div class="flex space-x-4 px-2 mb-3 border-b border-white/5 pb-2">\cb1 \
+\cb3                                 <button class="text-sm font-medium text-white border-b-2 border-robo-neon pb-1">Search</button>\cb1 \
+\cb3                                 <button class="text-sm font-medium text-gray-500 hover:text-white transition">Exchange</button>\cb1 \
+\cb3                                 <button class="text-sm font-medium text-gray-500 hover:text-white transition">Create</button>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                             \cb1 \
+\cb3                             <!-- Input -->\cb1 \
+\cb3                             <div class="flex items-center gap-3">\cb1 \
+\cb3                                 <span class="text-gray-500 text-xl pl-2">\uc0\u8981 </span>\cb1 \
+\cb3                                 <input type="text" placeholder="Search the decentralized web or ask an agent..." \cb1 \
+\cb3                                     class="bg-transparent border-none text-white w-full focus:ring-0 text-lg placeholder-gray-600 font-light h-12">\cb1 \
+\cb3                                 <button class="bg-robo-neon text-black font-bold px-6 py-2 rounded-lg hover:bg-white hover:shadow-[0_0_20px_rgba(0,255,157,0.5)] transition duration-300">\cb1 \
+\cb3                                     GO\cb1 \
+\cb3                                 </button>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                         </div>\cb1 \
+\
+\cb3                         <!-- Trusted By Ticker -->\cb1 \
+\cb3                         <div class="pt-12 opacity-60">\cb1 \
+\cb3                             <p class="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4">Powered By</p>\cb1 \
+\cb3                             <div class="flex justify-center gap-8 text-lg font-display text-gray-600">\cb1 \
+\cb3                                 <span>ETHEREUM</span>\cb1 \
+\cb3                                 <span>SOLANA</span>\cb1 \
+\cb3                                 <span>OPENAI</span>\cb1 \
+\cb3                                 <span>IPFS</span>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\
+\cb3             <!-- Rationale Block -->\cb1 \
+\cb3             <div class="bg-white p-6 rounded-lg border-l-4 border-robo-purple shadow-sm">\cb1 \
+\cb3                 <h3 class="font-bold text-gray-900 mb-2">UX Rationale</h3>\cb1 \
+\cb3                 <p class="text-sm text-gray-600 leading-relaxed">\cb1 \
+\cb3                     The design utilizes a <strong>dark aesthetic</strong> common in Web3 to signal "developer-friendly" and "cutting-edge." \cb1 \
+\cb3                     The central search bar acts as a familiar anchor (like Google) but is augmented with tabs (Search/Exchange/Create) to hint at the broader capabilities without overwhelming the new user.\cb1 \
+\cb3                     The background blurs utilize the brand colors (Neon Green & Purple) to create depth without clutter.\cb1 \
+\cb3                 </p>\cb1 \
+\cb3             </div>\cb1 \
+\cb3         </section>\cb1 \
+\
+\
+\cb3         <!-- View: Task 2 (Magic Canvas) -->\cb1 \
+\cb3         <section id="view-task2" class="hidden animate-fade-in space-y-6">\cb1 \
+\cb3             <div class="flex justify-between items-end mb-2">\cb1 \
+\cb3                 <div>\cb1 \
+\cb3                     <h2 class="text-2xl font-bold text-gray-900">Task 2: The Magic Canvas</h2>\cb1 \
+\cb3                     <p class="text-gray-500 text-sm">Natural Language to Automation Pipeline.</p>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3                 <div class="flex gap-2">\cb1 \
+\cb3                     <button class="bg-indigo-600 text-white px-4 py-2 rounded shadow hover:bg-indigo-700 transition text-sm font-medium" onclick="app.magicCanvas.runDemo()">\cb1 \
+\cb3                         \uc0\u9654  Run Demo\cb1 \
+\cb3                     </button>\cb1 \
+\cb3                     <button class="bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded hover:bg-gray-50 transition text-sm" onclick="app.magicCanvas.reset()">\cb1 \
+\cb3                         Reset\cb1 \
+\cb3                     </button>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3             </div>\cb1 \
+\
+\cb3             <!-- SaaS Interface Container -->\cb1 \
+\cb3             <div class="bg-white border border-gray-200 rounded-xl shadow-xl h-[700px] flex flex-col overflow-hidden">\cb1 \
+\cb3                 \cb1 \
+\cb3                 <!-- App Header -->\cb1 \
+\cb3                 <div class="h-14 border-b border-gray-200 flex items-center justify-between px-6 bg-gray-50">\cb1 \
+\cb3                     <div class="flex items-center gap-2">\cb1 \
+\cb3                         <div class="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center text-white text-xs font-bold">R</div>\cb1 \
+\cb3                         <span class="font-bold text-gray-700">Studio</span>\cb1 \
+\cb3                         <span class="text-gray-300">/</span>\cb1 \
+\cb3                         <span class="text-gray-500 text-sm">Untitled Pipeline</span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <div class="flex items-center gap-4">\cb1 \
+\cb3                         <span class="text-xs text-green-600 font-medium bg-green-50 px-2 py-1 rounded border border-green-100 hidden" id="status-indicator">\uc0\u9679  Live</span>\cb1 \
+\cb3                         <div class="w-8 h-8 bg-gray-200 rounded-full"></div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <!-- Main Workspace -->\cb1 \
+\cb3                 <div class="flex-1 flex overflow-hidden relative">\cb1 \
+\cb3                     \cb1 \
+\cb3                     <!-- Left Panel: Chat/Dialogue -->\cb1 \
+\cb3                     <div class="w-1/3 min-w-[300px] border-r border-gray-200 flex flex-col bg-white z-10 transition-all duration-300" id="panel-chat">\cb1 \
+\cb3                         <div class="p-4 border-b border-gray-100">\cb1 \
+\cb3                             <h3 class="text-sm font-bold text-gray-700">AI Assistant</h3>\cb1 \
+\cb3                             <p class="text-xs text-gray-400">Describe your workflow in plain English.</p>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         \cb1 \
+\cb3                         <!-- Chat History -->\cb1 \
+\cb3                         <div class="flex-1 p-4 space-y-4 overflow-y-auto bg-gray-50/50" id="chat-history">\cb1 \
+\cb3                             <!-- Initial Message -->\cb1 \
+\cb3                             <div class="flex gap-3">\cb1 \
+\cb3                                 <div class="w-8 h-8 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs">AI</div>\cb1 \
+\cb3                                 <div class="bg-white p-3 rounded-lg rounded-tl-none border border-gray-200 text-sm text-gray-600 shadow-sm">\cb1 \
+\cb3                                     Hi! What workflow would you like to build today?\cb1 \
+\cb3                                 </div>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                         </div>\cb1 \
+\
+\cb3                         <!-- Input Area -->\cb1 \
+\cb3                         <div class="p-4 border-t border-gray-200 bg-white">\cb1 \
+\cb3                             <div class="relative">\cb1 \
+\cb3                                 <textarea id="prompt-input" rows="2" class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-none pr-10" placeholder="e.g., Get email from Gmail and save to Sheets..."></textarea>\cb1 \
+\cb3                                 <button onclick="app.magicCanvas.submitPrompt()" class="absolute right-2 bottom-2 text-indigo-600 hover:text-indigo-800 p-1">\cb1 \
+\cb3                                     \uc0\u10148 \cb1 \
+\cb3                                 </button>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     <!-- Right Panel: The Canvas -->\cb1 \
+\cb3                     <div class="flex-1 bg-[#F3F4F6] relative overflow-hidden flex items-center justify-center" id="canvas-area">\cb1 \
+\cb3                         \cb1 \
+\cb3                         <!-- Background Grid Pattern -->\cb1 \
+\cb3                         <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#6366f1 1px, transparent 1px); background-size: 20px 20px;"></div>\cb1 \
+\
+\cb3                         <!-- Empty State -->\cb1 \
+\cb3                         <div id="canvas-empty" class="text-center opacity-100 transition-opacity duration-500">\cb1 \
+\cb3                             <div class="inline-block p-4 rounded-full bg-white mb-4 shadow-sm">\cb1 \
+\cb3                                 <span class="text-4xl">
+\f2 \uc0\u10024 
+\f0 </span>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                             <h3 class="text-lg font-medium text-gray-900">The canvas is waiting</h3>\cb1 \
+\cb3                             <p class="text-gray-500 text-sm mt-1">Start chatting to generate nodes.</p>\cb1 \
+\cb3                         </div>\cb1 \
+\
+\cb3                         <!-- Loading State -->\cb1 \
+\cb3                         <div id="canvas-loading" class="hidden absolute flex flex-col items-center">\cb1 \
+\cb3                             <div class="w-12 h-12 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin mb-4"></div>\cb1 \
+\cb3                             <p class="text-sm font-medium text-indigo-600 animate-pulse">Analyzing intent...</p>\cb1 \
+\cb3                             <p class="text-xs text-gray-400 mt-1" id="loading-text">Identifying triggers...</p>\cb1 \
+\cb3                         </div>\cb1 \
+\
+\cb3                         <!-- Result State (Nodes) -->\cb1 \
+\cb3                         <div id="canvas-content" class="hidden absolute inset-0 w-full h-full">\cb1 \
+\cb3                             <!-- Nodes will be injected here by JS -->\cb1 \
+\cb3                         </div>\cb1 \
+\
+\cb3                         <!-- Edit\cb1 \
+}
